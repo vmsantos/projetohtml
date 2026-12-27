@@ -114,6 +114,7 @@ body {
     padding: 14px 16px;
     text-decoration: none;
     font-style: italic;
+    transition: color 0.4s;
 }
 
 .item:hover {
@@ -201,6 +202,10 @@ body {
     padding: 1%;
 }
 
+.visitar, .visitar a {
+    transition: background-color 0.4s, color 0.4s;
+}
+
 .visitar:hover {
     background-color: #232930;
 
@@ -219,6 +224,14 @@ body {
     text-align: center;
     margin: 0 0 10% 0;
 
+}
+
+.redessociais a {
+    transition: background-color 0.4s;
+}
+
+.redessociais a:hover {
+    background-color: #232930;
 }
 
 .faces{

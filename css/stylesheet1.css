@@ -145,6 +145,7 @@ body {
     padding: 14px 16px;
     text-decoration: none;
     font-style: italic;
+    transition: color 0.4s;
 }
 
 .item:hover {
@@ -201,11 +202,27 @@ body {
     width: 288px;
     margin: auto;
     padding: 5em;
+    /* background-image não aceita transição. A sombra interna, com metade da largura do
+       bloco, cobre a imagem inteira e, por ser uma cor, escurece aos poucos. */
+    box-shadow: inset 0 0 0 144px rgba(35, 41, 48, 0);
+    transition: box-shadow 0.4s;
 }
 
-.portfolio:hover, .portfolio:hover > div {
-    background-image: none;
-    background-color: rgba(35, 41, 48, 1);
+.portfolio:hover > div {
+    box-shadow: inset 0 0 0 144px rgba(35, 41, 48, 1);
+}
+
+.portfolio h2, .portfolio p {
+    transition: color 0.4s;
+}
+
+.portfolio hr {
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.portfolio:hover hr {
+    opacity: 1;
 }
 
 .portfolio:hover  h2{
@@ -308,7 +325,7 @@ body {
     background-position: center;
 }
 
-#grande{
+.grande{
     font-weight: 600;
     color: #e1cdaa;
     font-style: italic;
@@ -316,7 +333,7 @@ body {
     font-size: 25px;
 }
 
-#pequeno{
+.pequeno{
     font-weight:300;
     color: white;
     font-style: normal;
@@ -341,9 +358,11 @@ body {
 
 .contato a{
     font-weight: 900;
+    transition: color 0.4s;
 }
 
-.contato a:link{
+/* sem :visited, o link já visitado voltava ao roxo sublinhado do navegador */
+.contato a:link, .contato a:visited{
     text-decoration: none;
     color: black;
 }
@@ -372,6 +391,7 @@ input, textarea{
     font-style: italic;
     border: hidden;
     width: 8em;
+    transition: background-color 0.4s;
 }
 
 .enviar:hover {
