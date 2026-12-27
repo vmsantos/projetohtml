@@ -117,15 +117,15 @@
         <div class="caneca"></div>
         <div class="janela"></div>
 
-        <span id="grande">Tenho ideias</span>
-        <span id="grande">Implemento design</span>
-        <span id="grande">Faço seu site</span>
-        <span id="pequeno">Descrição</span>
-        <span id="pequeno">Descrição</span>
-        <span id="pequeno">Descrição</span>
-        <span id="pequeno">Lorem ipsum dolor sit amet.</span>
-        <span id="pequeno">Lorem ipsum dolor sit amet.</span>
-        <span id="pequeno">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad maiores maxime qui, sapiente sequi soluta.</span>
+        <span class="grande">Tenho ideias</span>
+        <span class="grande">Implemento design</span>
+        <span class="grande">Faço seu site</span>
+        <span class="pequeno">Descrição</span>
+        <span class="pequeno">Descrição</span>
+        <span class="pequeno">Descrição</span>
+        <span class="pequeno">Lorem ipsum dolor sit amet.</span>
+        <span class="pequeno">Lorem ipsum dolor sit amet.</span>
+        <span class="pequeno">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad maiores maxime qui, sapiente sequi soluta.</span>
 
     </div>
 </div>
@@ -142,14 +142,14 @@
             <div class="formtop">
                 <div>
 
-                    <input id="nome" type="text" value="Seu nome..."
+                    <input id="nome" name="nome" type="text" value="Seu nome..."
                            onfocus="if(this.value==this.defaultValue)this.value='';"
                            onblur="if(this.value=='')this.value=this.defaultValue;">
                 </div>
 
                 <div>
 
-                    <input id="email" type="text" value="Seu e-mail..."
+                    <input id="email" name="email" type="text" value="Seu e-mail..."
                            onfocus="if(this.value==this.defaultValue)this.value='';"
                            onblur="if(this.value=='')this.value=this.defaultValue;">
                 </div>
@@ -158,7 +158,7 @@
 
 
             <div class="descricao">
-                <textarea rows="4" cols="20" onfocus="if(this.value==this.defaultValue)this.value='';"
+                <textarea name="mensagem" rows="4" cols="20" onfocus="if(this.value==this.defaultValue)this.value='';"
                           onblur="if(this.value=='')this.value=this.defaultValue;">Sua mensagem...</textarea>
             </div>
             <input type="submit" value="Enviar" class="enviar">
@@ -168,8 +168,6 @@
     </div>
 </div>
 <div class="footer"> &copy; 2017 Criado na CJR Lorem ipsum dolor.</div>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-<script src="js/scripts.js"></script>
 </body>
 
 </html>
